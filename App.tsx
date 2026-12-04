@@ -291,7 +291,7 @@ export default function App() {
             </div>
             <nav className="nav-links" aria-label="Main navigation">
               <a href="#method">Method</a>
-              <a href="#strategy">Services</a>
+              <a href="#services">Services</a>
               <a href="#support">Start</a>
             </nav>
           </div>
