@@ -37,17 +37,32 @@ const flowSteps = [
   },
 ];
 
+const partnershipSprint = "Partnership Pipeline Sprint";
+const operationsRetainer = "Strategic Operations Retainer";
+
 const packages = [
   {
     name: "First Step Intensive",
     subtitle:
-      "For leaders who know something needs to change, but need the right place to begin.",
+      "A focused engagement for leaders who need more than a conversation about what’s stuck.",
     example:
-      "Best when things feel messy, important work is getting stuck, and you need someone to help name the real issue and map the smartest first move.",
+      "Together we’ll identify the bottleneck. You’ll leave with a short written roadmap that shows what to tackle first and what to do next.",
     bullets: [
       "Focused diagnosis of what is slowing the work down",
       "Clear priorities for what to address first",
-      "Strategic recommendations shaped to your actual team",
+      "A short written roadmap tailored to your team",
+    ],
+  },
+  {
+    name: partnershipSprint,
+    subtitle:
+      "For teams that know partnerships could move the work forward but aren’t sure who to approach or how to follow through.",
+    example:
+      "Leave with a shortlist of people and organizations worth approaching, a plan for reaching out, and a tracker your team can use after the first conversation.",
+    bullets: [
+      "A shortlist based on shared goals and fit",
+      "Outreach messages and a clear next step for each priority",
+      "A simple tracker for contacts, owners, and follow-up",
     ],
   },
   {
@@ -63,13 +78,13 @@ const packages = [
     ],
   },
   {
-    name: "Strategic Operations Retainer",
+    name: operationsRetainer,
     subtitle:
       "For leaders who want ongoing partnership as they refine, scale, and lead through change.",
     example:
       "Ideal after implementation, when you need someone to maintain the system, refine it, or step in as a fractional operations partner.",
     bullets: [
-      "Ongoing strategic thought partnership",
+      "Ongoing advice and support with decisions",
       "Implementation support and refinement",
       "A calmer, more intentional operational backbone",
     ],
@@ -134,9 +149,9 @@ const engagements = [
   },
   {
     label: "Support",
-    name: "Strategic Advisory",
+    name: operationsRetainer,
     price: "Starting at $4,500/month",
-    body: "Best for leaders who want ongoing thought partnership, decision support, and a steady operations mind in the room.",
+    body: "Ongoing advice, decision support, and hands-on help putting changes into practice.",
   },
 ];
 
@@ -144,7 +159,7 @@ const paidCall = {
   name: "First Step Call",
   price: "$95",
   duration: "20 minutes",
-  body: "A focused session for founders, executives, and teams who know something in the work is not flowing the way it should, but need help naming the issue and identifying the smartest next move.",
+  body: "A 20-minute conversation to get clearer about what’s stuck and decide where to start. If you want a written roadmap, that’s the First Step Intensive.",
   bullets: [
     "A clearer read on what is actually stuck",
     "Insight into where the friction is coming from",
@@ -552,9 +567,8 @@ export default function App() {
               </h2>
             </div>
             <p className="packages-summary">
-              Start with a focused engagement, move into a deeper reset, or
-              bring SoftPowerWorks in for ongoing support once the systems are
-              in motion.
+              Get clear on what to tackle first, build a partnership pipeline,
+              reset how your team works, or bring in ongoing support.
             </p>
           </div>
 
@@ -580,6 +594,20 @@ export default function App() {
                     </div>
                   ))}
                 </div>
+                {pkg.name === partnershipSprint && (
+                  <div className="paid-actions">
+                    <a
+                      className="button button-secondary"
+                      href="#inquiry"
+                      onClick={() =>
+                        setFormData((prev) => ({ ...prev, inquiryType: partnershipSprint }))
+                      }
+                    >
+                      Ask about the sprint
+                      <ArrowRight className="button-icon" />
+                    </a>
+                  </div>
+                )}
               </motion.div>
             ))}
           </div>
@@ -638,6 +666,7 @@ export default function App() {
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.75, delay: 0.06 }}
               className="panel panel-dark"
+              id="inquiry"
             >
               <SectionLabel>Inquiry</SectionLabel>
               <h2 className="section-title display">Start here.</h2>
@@ -705,8 +734,8 @@ export default function App() {
                       <option>First Step Intensive</option>
                       <option>Operational Reset</option>
                       <option>Workflow & Process Design</option>
-                      <option>Strategic Operations Retainer</option>
-                      <option>Strategic Advisory</option>
+                      <option>{partnershipSprint}</option>
+                      <option>{operationsRetainer}</option>
                       <option>Not sure yet</option>
                     </select>
                   </div>
