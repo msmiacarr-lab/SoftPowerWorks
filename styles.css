@@ -71,7 +71,8 @@ img { display: block; max-width: 100%; }
 .section-body { margin-top: 1.25rem; }
 .max-text { max-width: 38rem; }
 .quote-grid, .process-grid, .engagements-grid, .packages-grid, .support-top-grid, .support-bottom-grid { display: grid; gap: 1px; border: 1px solid var(--line); background: rgba(255,255,255,.10); }
-.quote-grid, .engagements-grid, .packages-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+.quote-grid, .engagements-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+.packages-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
 .quote-text { margin: 0; font-size: 2rem; line-height: 2.25rem; }
 .process-panel { display: grid; gap: 1.25rem; grid-template-columns: 72px 1fr; }
 .process-step { font-size: 1.6rem; color: var(--muted-2); }
