@@ -274,11 +274,11 @@ export default function App() {
                 Strategic operations for people-centered teams
               </div>
             </div>
-            <div className="nav-links">
+            <nav className="nav-links" aria-label="Main navigation">
               <a href="#method">Method</a>
               <a href="#strategy">Services</a>
               <a href="#support">Start</a>
-            </div>
+            </nav>
           </div>
         </div>
 
@@ -644,7 +644,7 @@ export default function App() {
               <p className="section-body">
                 Share a little about what is happening in your organization and
                 what kind of support you think you may need. This form opens a
-                prefilled inquiry email to admin@softpowerworks.us.
+                draft in your email app. You’ll still need to send it.
               </p>
 
               <div className="form-grid">
@@ -759,9 +759,16 @@ export default function App() {
 
               <div className="paid-actions">
                 <a href={inquiryHref} className="button button-primary full-width">
-                  Send inquiry
+                  Open email draft
                   <ArrowRight className="button-icon" />
                 </a>
+                <p className="muted-note">
+                  If no draft opens, send your inquiry directly to{" "}
+                  <a className="text-email-link" href="mailto:admin@softpowerworks.us">
+                    admin@softpowerworks.us
+                  </a>
+                  .
+                </p>
                 <p className="muted-note">
                   I do not offer free consultation calls through the site.
                   Inquiry happens here first.
@@ -814,7 +821,9 @@ export default function App() {
               <div className="contact-stack">
                 <div className="contact-row">
                   <Mail className="contact-icon" />
-                  <span>admin@softpowerworks.us</span>
+                  <a className="text-email-link" href="mailto:admin@softpowerworks.us">
+                    admin@softpowerworks.us
+                  </a>
                 </div>
                 <div className="contact-note">
                   Selective engagements for founders, executives, and
