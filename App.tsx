@@ -70,25 +70,25 @@ const packages = [
   {
     name: "Operational Reset",
     subtitle:
-      "For teams that need stronger structure, cleaner workflows, and more trust in how work moves.",
+      "Reset how a team works together.",
     example:
-      "Best when your team has grown, the work has gotten more complex, and your current systems no longer match how people actually need to work.",
+      "Best when the same problems keep showing up across projects, not just in one workflow.",
     bullets: [
-      "Workflow and ownership redesign",
-      "Meeting rhythm, handoff, and decision support",
-      "Systems that fit the real texture of the work",
+      "Clear roles and ownership",
+      "An agreed way to make decisions and work together",
+      "A plan to put the changes into practice",
     ],
   },
   {
     name: operationsRetainer,
     subtitle:
-      "For leaders who want ongoing partnership as they refine, scale, and lead through change.",
+      "Get ongoing help putting changes into practice.",
     example:
-      "Ideal after implementation, when you need someone to maintain the system, refine it, or step in as a fractional operations partner.",
+      "We agree on what to work on each month. You get hands-on help with those priorities, not unlimited on-call coverage.",
     bullets: [
-      "Ongoing advice and support with decisions",
-      "Implementation support and refinement",
-      "A calmer, more intentional operational backbone",
+      "Agreed priorities for the month",
+      "Advice when decisions need to be made",
+      "Hands-on help with the work we agreed to take on",
     ],
   },
 ];
@@ -141,19 +141,22 @@ const engagements = [
     label: "Strategy",
     name: "Operational Reset",
     price: "Starting at $12,000",
-    body: "Best for organizations that need a stronger operating structure, clearer ownership, and a more functional internal rhythm.",
+    tagline: "Reset how a team works together.",
+    body: "If the same problems keep showing up across projects, fixing one workflow won’t do it. We’ll clarify who owns what, how decisions get made, and what the team needs to change first. You’ll leave with an agreed way of working and a plan to put it into practice.",
   },
   {
     label: "Systems",
     name: "Workflow & Process Design",
     price: "Starting at $8,500",
-    body: "Best when work is getting stuck in handoffs, approvals, or unclear systems and you need a cleaner path forward.",
+    tagline: "Fix one process that keeps getting stuck.",
+    body: "If approvals keep bouncing between people or onboarding starts from scratch every time, we’ll redesign that one workflow. You’ll leave with a clear process, named owners, and a handoff your team can actually use.",
   },
   {
     label: "Support",
     name: operationsRetainer,
     price: "Starting at $4,500/month",
-    body: "Ongoing advice, decision support, and hands-on help putting changes into practice.",
+    tagline: "Get ongoing help putting changes into practice.",
+    body: "Each month, we agree on what you need me to help move forward. I’ll advise on decisions and work alongside your team on those priorities. This is ongoing support with an agreed scope, not unlimited on-call coverage.",
   },
 ];
 
@@ -584,6 +587,7 @@ export default function App() {
               >
                 <p className="engagement-label">{item.label}</p>
                 <p className="engagement-name display">{item.name}</p>
+                <p className="engagement-body"><strong>{item.tagline}</strong></p>
                 <p className="engagement-price">{item.price}</p>
                 <p className="engagement-body">{item.body}</p>
               </motion.div>
