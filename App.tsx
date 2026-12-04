@@ -538,6 +538,23 @@ export default function App() {
         </div>
       </section>
 
+      <section id="services" className="section service-teasers" aria-labelledby="services-heading">
+        <div className="container">
+          <SectionLabel>Services</SectionLabel>
+          <h2 id="services-heading" className="section-title display">Support for boards and teams building what comes next.</h2>
+          <div className="service-links">
+            <a className="panel" href="/nonprofit-board-governance/">
+              <h3 className="display">Nonprofit Board Governance &amp; Retreat Facilitation</h3>
+              <p>Clarify board and staff roles, make better use of meeting time, and leave your retreat with a plan.</p>
+            </a>
+            <a className="panel" href="/strategic-partnership-development/">
+              <h3 className="display">Strategic Partnership Development</h3>
+              <p>Find the right partners and build a practical system for outreach and follow-up.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* ── ENGAGEMENTS + PACKAGES ── */}
       <section className="section">
         <div className="container">
