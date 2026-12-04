@@ -264,6 +264,18 @@ export default function App() {
     return () => clearTimeout(timer);
   }, []);
 
+  useEffect(() => {
+    // These links can arrive from a static service page before React renders the target.
+    const initialHash = window.location.hash;
+    if (initialHash !== "#services" && initialHash !== "#inquiry") return;
+
+    const frame = window.requestAnimationFrame(() => {
+      if (window.location.hash !== initialHash) return;
+      document.getElementById(initialHash.slice(1))?.scrollIntoView({ behavior: "instant" });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
+
   return (
     <div className="site-shell">
       <IntroOverlay show={showIntro} />
