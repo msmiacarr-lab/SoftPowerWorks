@@ -43,10 +43,11 @@ const operationsRetainer = "Strategic Operations Retainer";
 const packages = [
   {
     name: "First Step Intensive",
+    price: "From $1,500",
     subtitle:
       "A focused engagement for leaders who need more than a conversation about what’s stuck.",
     example:
-      "Together we’ll identify the bottleneck. You’ll leave with a short written roadmap that shows what to tackle first and what to do next.",
+      "In one focused working session, we’ll identify what’s stuck. You’ll leave with a short written roadmap that shows what to tackle first and what to do next. Implementation is separate.",
     bullets: [
       "Focused diagnosis of what is slowing the work down",
       "Clear priorities for what to address first",
@@ -55,13 +56,14 @@ const packages = [
   },
   {
     name: partnershipSprint,
+    price: "From $3,500",
     subtitle:
       "For teams that know partnerships could move the work forward but aren’t sure who to approach or how to follow through.",
     example:
-      "Leave with a shortlist of people and organizations worth approaching, a plan for reaching out, and a tracker your team can use after the first conversation.",
+      "Leave with a prioritized list of people and organizations worth approaching, outreach direction, and a follow-up tracker. If you’d like me to run outreach for you, I’ll quote that separately.",
     bullets: [
       "A shortlist based on shared goals and fit",
-      "Outreach messages and a clear next step for each priority",
+      "Outreach direction and a clear next step for each priority",
       "A simple tracker for contacts, owners, and follow-up",
     ],
   },
@@ -613,6 +615,7 @@ export default function App() {
                 className="panel"
               >
                 <p className="package-title display">{pkg.name}</p>
+                {pkg.price && <p className="engagement-price">{pkg.price}</p>}
                 <p className="package-subtitle">{pkg.subtitle}</p>
                 <p className="package-example">{pkg.example}</p>
                 <div className="package-bullets">
